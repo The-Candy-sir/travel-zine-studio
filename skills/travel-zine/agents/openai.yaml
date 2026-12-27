@@ -1,0 +1,4 @@
+interface:
+  display_name: "Travel Zine Studio"
+  short_description: "将旅行照片整理为有时间线、日常旁白和跨页预览的竖版纪念册"
+  default_prompt: "用 $travel-zine 把这次旅行的照片整理成一本纪念册，先给我看联系表和时间线。"
