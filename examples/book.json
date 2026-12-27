@@ -1,0 +1,16 @@
+{
+  "title":"沿海慢车",
+  "countries":["葡萄牙"],
+  "pages":[
+    {"kind":"cover","date":"TRAVEL ZINE   /   01","place":"PORTUGAL","label":"THE COASTAL LINE","title":"沿海慢车","body":"一段去海边的路   ·   插画样刊","photos":["P00001"]},
+    {"kind":"letter","tone":"sand","date":"FIELD NOTES","place":"01  —  02","label":"PREFACE","title":"写给坐在窗边的人","body":"照片还没整理的时候，我总记得海。\n\n把它们按顺序摊开，才发现去海边的那段路占了大半。电线绕过屋顶，船一艘接一艘从窗外过去。\n\n我把路上看到的，也留在了这里。","photos":["P00002"]},
+    {"kind":"contents","date":"CONTENTS","place":"02 DAYS","label":"ALONG THE COAST","title":"这一路","body":"例册采用虚构行程和原创插画。"},
+    {"kind":"country","date":"06 / 12","place":"PORTUGAL","country":"葡萄牙","toc":"葡萄牙 · 海风吹过屋顶","label":"01  /  PORTUGAL","title":"葡萄牙","route":"LISBOA    /    ATLÂNTICO","body":"红色的屋瓦一层层往下铺，最远处露出一小片水面。我们从坡上往下走。","photos":["P00003"]},
+    {"kind":"journal","date":"06 / 12","place":"LISBOA","country":"葡萄牙","toc":"电车开过街角","label":"DAY 01","title":"街角的黄车","body":"路口等车的工夫，先看见了车顶上方那几根细细的线。","photos":["P00004","P00005","P00006","P00007","P00008"],"rows":[2,3]},
+    {"kind":"journal","date":"06 / 12","place":"LISBOA","country":"葡萄牙","toc":"桌上的橙子","label":"DAY 01","title":"橙子和咖啡","body":"咖啡杯旁边的橙子滚到了桌边。桌布上，一道影子慢慢挪过来。","tone":"coffee","top":true,"photos":["P00009","P00010","P00011"],"rows":[1,2]},
+    {"kind":"feature","date":"06 / 13","place":"CASCAIS","country":"葡萄牙","toc":"白帆靠了岸","label":"DAY 02","title":"白帆靠了岸","body":"坐在岸边，看风把一张帆撑得鼓鼓的。","photos":["P00012"]},
+    {"kind":"journal","date":"06 / 13","place":"CASCAIS","country":"葡萄牙","toc":"入夜的灯塔","label":"DAY 02","title":"海面暗下来","body":"船身和海水快要分不清了，灯塔顶上还留着一点黄。","tone":"night","photos":["P00013","P00014","P00015","P00016"],"rows":[2,2]},
+    {"kind":"closing","date":"POSTCARD","place":"ATLÂNTICO","title":"回程的窗户","label":"ON THE WAY BACK","body":"最后一眼的海，装进了车窗里。","photos":["P00017"]},
+    {"kind":"closing","tone":"night","date":"TRAVEL ZINE STUDIO","place":"Nº 01","title":"沿海慢车","body":"葡萄牙  ·  插画演示册\n\n图像、日期与文字均为排版演示所作。\n本册没有使用私人旅行照片。"}
+  ]
+}
